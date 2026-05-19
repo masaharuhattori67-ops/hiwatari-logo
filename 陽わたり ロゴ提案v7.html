@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>陽わたり｜ロゴ提案</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&family=DM+Mono:wght@400;500&display=swap');
+
+:root {
+  --T:#b83a10; --G:#3a6040; --A:#c87000;
+  --K:#1c1408; --C:#f5ead8; --D:#7a6a52;
+  --B:#ddd0b8; --P:#fdfaf4; --BG:#ede8df;
+}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+html{scroll-behavior:smooth;}
+body{background:var(--BG);color:var(--K);font-family:'Noto Sans JP',sans-serif;font-size:14px;line-height:1.6;max-width:480px;margin:0 auto;}
+
+/* ── NAV ── */
+.nav{position:sticky;top:0;z-index:100;background:var(--K);display:flex;border-bottom:2px solid rgba(255,255,255,.06);}
+.nb{flex:1;padding:13px 2px;border:none;background:none;color:rgba(255,255,255,.4);font-family:'DM Mono',monospace;font-size:10px;letter-spacing:.5px;cursor:pointer;transition:all .2s;text-transform:uppercase;white-space:nowrap;}
+.nb.on{color:var(--A);background:rgba(255,255,255,.05);border-bottom:2px solid var(--A);}
+
+/* ── HEADER ── */
+.hd{background:var(--K);padding:36px 20px 30px;position:relative;}
+.hd::after{content:'';position:absolute;bottom:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--T),var(--A),var(--G));}
+.hd-eye{font-family:'DM Mono',monospace;font-size:10px;letter-spacing:3px;color:var(--A);text-transform:uppercase;margin-bottom:10px;}
+.hd-h1{font-family:'Noto Serif JP',serif;font-size:28px;font-weight:700;color:var(--C);line-height:1.2;}
+.hd-h1 em{color:#e8950a;font-style:normal;}
+.hd-sub{font-size:12px;color:#888;margin-top:8px;}
+
+/* ── 概要バー ── */
+.overview{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--B);border-top:1px solid var(--B);}
+.ov-cell{background:var(--P);padding:12px 12px 14px;text-align:center;}
+.ov-plan{font-family:'DM Mono',monospace;font-size:9px;letter-spacing:2px;color:var(--D);margin-bottom:5px;}
+.ov-thumb{display:flex;justify-content:center;margin-bottom:6px;}
+.ov-name{font-size:11px;font-weight:700;line-height:1.3;}
+.ov-cell.rec{background:#fff8f0;}
+.ov-rec-badge{font-family:'DM Mono',monospace;font-size:8px;background:var(--T);color:#fff;padding:2px 6px;border-radius:2px;display:inline-block;margin-bottom:4px;}
+
+/* ── SECTION ── */
+.sec{background:var(--P);margin-bottom:8px;scroll-margin-top:48px;}
+.ph{padding:18px 16px 14px;border-bottom:1px solid var(--B);position:relative;}
+.ph::before{content:'';position:absolute;left:0;top:0;bottom:0;width:4px;}
+.phT::before{background:var(--T);}
+.phA::before{background:var(--A);}
+.phG::before{background:var(--G);}
+.phN::before{background:var(--K);}
+.ph-row{display:flex;align-items:center;gap:10px;margin-bottom:4px;}
+.ph-num{font-family:'DM Mono',monospace;font-size:9px;letter-spacing:3px;color:var(--D);}
+.ph-name{font-family:'Noto Serif JP',serif;font-size:19px;font-weight:700;}
+.phT .ph-name{color:var(--T);}
+.phA .ph-name{color:var(--A);}
+.phG .ph-name{color:var(--G);}
+.phN .ph-name{color:var(--K);}
+.ph-rec{margin-left:auto;font-family:'DM Mono',monospace;font-size:9px;background:var(--T);color:#fff;padding:4px 9px;border-radius:2px;flex-shrink:0;}
+.ph-txt{font-size:13px;color:var(--D);line-height:1.6;}
+
+/* ── PREVIEW ── */
+.lp{padding:16px;border-bottom:1px solid var(--B);}
+.bgrow{display:flex;gap:8px;margin-bottom:14px;}
+.bgb{flex:1;padding:10px 4px;border:1.5px solid var(--B);border-radius:3px;background:none;font-size:12px;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:5px;transition:border-color .15s,color .15s;font-family:'Noto Sans JP',sans-serif;color:var(--D);}
+.bgb .dot{width:11px;height:11px;border-radius:50%;border:1.5px solid var(--B);flex-shrink:0;}
+.bgb.on{border-color:var(--T);color:var(--T);}
+.bgb.on .dot{border-color:var(--T);}
+.cvs{border-radius:4px;border:1px solid var(--B);display:flex;align-items:center;justify-content:center;padding:24px 12px;transition:background .3s;min-height:200px;}
+.cvs svg{width:100%;max-width:280px;height:auto;}
+
+/* ── POINTS ── */
+.pts{padding:16px;border-bottom:1px solid var(--B);}
+.slb{font-family:'DM Mono',monospace;font-size:9px;letter-spacing:3px;color:var(--D);text-transform:uppercase;margin-bottom:10px;}
+.pi{display:flex;gap:10px;padding:9px 0;border-bottom:1px solid #ede5d5;font-size:13px;line-height:1.5;}
+.pi:last-child{border:none;}
+.pi .arr{color:var(--A);flex-shrink:0;margin-top:1px;}
+.pi.note .arr{color:var(--D);}
+
+/* ── USAGE ── */
+.usg{padding:16px;border-bottom:1px solid var(--B);}
+.ug{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;}
+.uc{display:flex;flex-direction:column;align-items:center;gap:3px;padding:10px 4px;background:#f5f0e8;border-radius:3px;font-size:11px;color:var(--D);text-align:center;}
+.um{font-size:15px;}
+
+/* ── MOCKS ── */
+.mks{padding:16px;border-bottom:1px solid var(--B);}
+.mks-sc{display:flex;gap:12px;overflow-x:auto;-webkit-overflow-scrolling:touch;padding-bottom:8px;}
+.mks-sc::-webkit-scrollbar{height:3px;}
+.mks-sc::-webkit-scrollbar-track{background:var(--B);border-radius:2px;}
+.mks-sc::-webkit-scrollbar-thumb{background:var(--T);border-radius:2px;}
+.mi{display:flex;flex-direction:column;align-items:center;flex-shrink:0;}
+.ml{font-family:'DM Mono',monospace;font-size:9px;letter-spacing:1px;color:var(--D);margin-top:6px;text-transform:uppercase;}
+
+/* ── 選択ボタン ── */
+.sel-wrap{padding:16px;}
+.sel-btn{display:block;width:100%;padding:14px;border:2px solid var(--B);border-radius:4px;background:none;font-family:'Noto Sans JP',sans-serif;font-size:14px;font-weight:700;color:var(--D);cursor:pointer;transition:all .2s;text-align:center;}
+.sel-btn:active{opacity:.75;}
+.sel-btn.chosen{border-color:var(--T);background:var(--T);color:#fff;}
+.sel-note{font-size:11px;color:var(--D);text-align:center;margin-top:8px;}
+
+/* ── NEXT ── */
+.ni{display:flex;gap:12px;padding:13px 0;border-bottom:1px solid #ede5d5;align-items:flex-start;}
+.ni:last-child{border:none;}
+.nn{font-family:'DM Mono',monospace;font-size:15px;font-weight:500;color:var(--T);flex-shrink:0;min-width:24px;}
+.nt{font-size:13px;line-height:1.6;}
+.nt strong{display:block;font-size:14px;margin-bottom:1px;}
+
+/* ── 推奨カード ── */
+.rec-banner{background:#fff8f0;border:1px solid #f5d08a;border-left:4px solid var(--A);border-radius:0 4px 4px 0;padding:14px 16px;font-size:13px;color:#7a4a00;line-height:1.7;}
+.rec-banner strong{display:block;font-size:14px;margin-bottom:4px;color:var(--K);}
+
+/* ── FOOTER ── */
+.ft{background:var(--K);padding:32px 20px;text-align:center;}
+.ft-t{font-family:'Noto Serif JP',serif;font-size:16px;font-weight:700;color:var(--C);margin-bottom:8px;}
+.ft-sub{font-size:12px;color:#888;line-height:1.8;}
+.ft-cta{display:inline-block;margin-top:16px;padding:12px 28px;background:var(--T);color:#fff;border-radius:3px;font-size:14px;font-weight:700;text-decoration:none;letter-spacing:.5px;}
+
+.gap{height:8px;background:var(--BG);}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<div class="hd">
+  <div class="hd-eye">LOGO PROPOSAL · 陽わたり · 2025</div>
+  <div class="hd-h1">陽わたり<br><em>ロゴ提案資料</em></div>
+  <div class="hd-sub">早川航陽（管理栄養士）× ハル ／ 無添加スナックブランド</div>
+</div>
+
+<!-- 3案概要バー -->
+<div class="overview">
+  <div class="ov-cell rec">
+    <div class="ov-plan">PLAN A</div>
+    <div class="ov-rec-badge">★ 推奨</div>
+    <div class="ov-thumb">
+      <svg viewBox="0 0 44 44" width="44" height="44" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="22" cy="22" r="8.5" fill="#b83a10"/>
+        <line x1="22" y1="13" x2="22" y2="5" stroke="#b83a10" stroke-width="2" stroke-linecap="round" opacity=".9"/>
+        <line x1="31" y1="22" x2="39" y2="22" stroke="#b83a10" stroke-width="2" stroke-linecap="round" opacity=".9"/>
+        <line x1="13" y1="22" x2="5" y2="22" stroke="#b83a10" stroke-width="2" stroke-linecap="round" opacity=".9"/>
+        <line x1="28.4" y1="15.6" x2="34" y2="10" stroke="#b83a10" stroke-width="1.5" stroke-linecap="round" opacity=".7"/>
+        <line x1="15.6" y1="15.6" x2="10" y2="10" stroke="#b83a10" stroke-width="1.5" stroke-linecap="round" opacity=".7"/>
+        <ellipse cx="22" cy="4" rx="1.5" ry="2.5" fill="#3a6040" opacity=".88"/>
+        <ellipse cx="40" cy="22" rx="2.5" ry="1.5" fill="#3a6040" opacity=".78"/>
+        <ellipse cx="4" cy="22" rx="2.5" ry="1.5" fill="#3a6040" opacity=".78"/>
+      </svg>
+    </div>
+    <div class="ov-name">光の放射<br>シンボル型</div>
+  </div>
+  <div class="ov-cell">
+    <div class="ov-plan">PLAN B</div>
+    <div style="height:22px;"></div>
+    <div class="ov-thumb">
+      <svg viewBox="0 0 44 30" width="44" height="30" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="8" cy="15" r="5.5" fill="#b83a10"/>
+        <line x1="8" y1="9" x2="8" y2="4" stroke="#b83a10" stroke-width="1.4" stroke-linecap="round" opacity=".9"/>
+        <line x1="13.5" y1="15" x2="18" y2="15" stroke="#b83a10" stroke-width="1.4" stroke-linecap="round" opacity=".9"/>
+        <line x1="2.5" y1="15" x2="-2" y2="15" stroke="#b83a10" stroke-width="1.4" stroke-linecap="round" opacity=".9"/>
+        <ellipse cx="8" cy="3" rx="1" ry="1.7" fill="#3a6040" opacity=".88"/>
+        <ellipse cx="19" cy="15" rx="1.7" ry="1" fill="#3a6040" opacity=".78"/>
+        <ellipse cx="-3" cy="15" rx="1.7" ry="1" fill="#3a6040" opacity=".78"/>
+        <line x1="21" y1="8" x2="21" y2="22" stroke="#b83a10" stroke-width=".7" opacity=".4"/>
+        <text x="24" y="13" font-family="serif" font-size="7" font-weight="700" fill="#1c1408">陽わたり</text>
+        <text x="24" y="20" font-family="sans-serif" font-size="4.5" font-weight="700" fill="#b83a10">管理栄養士監修</text>
+      </svg>
+    </div>
+    <div class="ov-name">テキスト<br>ファースト型</div>
+  </div>
+  <div class="ov-cell">
+    <div class="ov-plan">PLAN C</div>
+    <div style="height:22px;"></div>
+    <div class="ov-thumb">
+      <svg viewBox="0 0 44 44" width="44" height="44" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="22" cy="22" r="20" fill="none" stroke="#3a6040" stroke-width=".8" opacity=".3"/>
+        <g transform="translate(22,23)">
+          <circle cx="0" cy="0" r="6" fill="#b83a10" opacity=".9"/>
+          <circle cx="0" cy="0" r="3" fill="#c87000" opacity=".82"/>
+          <line x1="0" y1="-6" x2="0" y2="-13" stroke="#3a6040" stroke-width="1.2" stroke-linecap="round"/>
+          <line x1="0" y1="-10" x2="-5" y2="-13" stroke="#3a6040" stroke-width="1" stroke-linecap="round" opacity=".85"/>
+          <line x1="0" y1="-10" x2="5" y2="-13" stroke="#3a6040" stroke-width="1" stroke-linecap="round" opacity=".85"/>
+          <ellipse cx="0" cy="-15" rx="1.8" ry="3" fill="#3a6040" opacity=".88"/>
+          <ellipse cx="-6" cy="-14" rx="1.4" ry="2.5" fill="#3a6040" opacity=".7" transform="rotate(-24,-6,-14)"/>
+          <ellipse cx="6" cy="-14" rx="1.4" ry="2.5" fill="#3a6040" opacity=".7" transform="rotate(24,6,-14)"/>
+        </g>
+        <text x="22" y="40" text-anchor="middle" font-family="serif" font-size="5.5" font-weight="700" fill="#1c1408" letter-spacing="1.5">陽わたり</text>
+      </svg>
+    </div>
+    <div class="ov-name">植物<br>エンブレム型</div>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav class="nav" id="nav">
+  <button class="nb on" onclick="go('pA',0)">A 推奨</button>
+  <button class="nb" onclick="go('pB',1)">B</button>
+  <button class="nb" onclick="go('pC',2)">C</button>
+  <button class="nb" onclick="go('next',3)">まとめ</button>
+</nav>
+
+<div class="gap"></div>
+
+<!-- ══════ PLAN A ══════ -->
+<div class="sec" id="pA">
+  <div class="ph phT">
+    <div class="ph-row">
+      <div class="ph-num">PLAN A</div>
+      <div class="ph-name">光の放射シンボル型</div>
+      <div class="ph-rec">★ 推奨</div>
+    </div>
+    <div class="ph-txt">「陽わたり＝陽の光が渡る」をシンボルで表現。りんごから野菜・果物に展開してもロゴはそのまま使い続けられる。</div>
+  </div>
+
+  <div class="lp">
+    <div class="bgrow">
+      <button class="bgb on" data-plan="A" data-col="#fdfaf4" onclick="setBg(this)"><span class="dot" style="background:#fdfaf4;"></span>白</button>
+      <button class="bgb" data-plan="A" data-col="#1c1408" onclick="setBg(this)"><span class="dot" style="background:#1c1408;"></span>黒</button>
+      <button class="bgb" data-plan="A" data-col="#f5ead8" onclick="setBg(this)"><span class="dot" style="background:#f5ead8;border-color:#c8b898;"></span>クリーム</button>
+    </div>
+    <div class="cvs" id="cA" style="background:#fdfaf4;">
+      <svg viewBox="0 0 260 196" xmlns="http://www.w3.org/2000/svg">
+        <g transform="translate(130,76)">
+          <circle cx="0" cy="0" r="26" fill="#b83a10" class="sym-fill"/>
+          <line x1="0" y1="-30" x2="0" y2="-48" stroke="#b83a10" stroke-width="4" stroke-linecap="round" opacity=".92" class="sym-stroke"/>
+          <line x1="0" y1="-48" x2="0" y2="-62" stroke="#b83a10" stroke-width="1.8" stroke-linecap="round" opacity=".28" class="sym-stroke"/>
+          <line x1="30" y1="0" x2="48" y2="0" stroke="#b83a10" stroke-width="4" stroke-linecap="round" opacity=".92" class="sym-stroke"/>
+          <line x1="48" y1="0" x2="62" y2="0" stroke="#b83a10" stroke-width="1.8" stroke-linecap="round" opacity=".28" class="sym-stroke"/>
+          <line x1="-30" y1="0" x2="-48" y2="0" stroke="#b83a10" stroke-width="4" stroke-linecap="round" opacity=".92" class="sym-stroke"/>
+          <line x1="-48" y1="0" x2="-62" y2="0" stroke="#b83a10" stroke-width="1.8" stroke-linecap="round" opacity=".28" class="sym-stroke"/>
+          <line x1="0" y1="30" x2="0" y2="44" stroke="#b83a10" stroke-width="2.6" stroke-linecap="round" opacity=".38" class="sym-stroke"/>
+          <line x1="21.2" y1="-21.2" x2="33.9" y2="-33.9" stroke="#b83a10" stroke-width="2.8" stroke-linecap="round" opacity=".72" class="sym-stroke"/>
+          <line x1="33.9" y1="-33.9" x2="44.5" y2="-44.5" stroke="#b83a10" stroke-width="1.2" stroke-linecap="round" opacity=".24" class="sym-stroke"/>
+          <line x1="-21.2" y1="-21.2" x2="-33.9" y2="-33.9" stroke="#b83a10" stroke-width="2.8" stroke-linecap="round" opacity=".72" class="sym-stroke"/>
+          <line x1="-33.9" y1="-33.9" x2="-44.5" y2="-44.5" stroke="#b83a10" stroke-width="1.2" stroke-linecap="round" opacity=".24" class="sym-stroke"/>
+          <line x1="21.2" y1="21.2" x2="30" y2="30" stroke="#b83a10" stroke-width="2" stroke-linecap="round" opacity=".36" class="sym-stroke"/>
+          <line x1="-21.2" y1="21.2" x2="-30" y2="30" stroke="#b83a10" stroke-width="2" stroke-linecap="round" opacity=".36" class="sym-stroke"/>
+          <ellipse cx="0" cy="-66" rx="4" ry="7.5" fill="#3a6040" opacity=".88"/>
+          <ellipse cx="66" cy="0" rx="7.5" ry="4" fill="#3a6040" opacity=".78"/>
+          <ellipse cx="-66" cy="0" rx="7.5" ry="4" fill="#3a6040" opacity=".78"/>
+          <circle cx="-7" cy="-7" r="8" fill="#fff" opacity=".16"/>
+        </g>
+        <text id="a-brand" x="130" y="126" text-anchor="middle" font-family="'Noto Serif JP',serif" font-size="27" font-weight="700" fill="#1c1408" letter-spacing="6">陽わたり</text>
+        <text id="a-dietitian" x="130" y="146" text-anchor="middle" font-family="'Noto Sans JP',sans-serif" font-size="12" font-weight="700" fill="#b83a10" letter-spacing="2">管理栄養士監修</text>
+        <line id="a-line" x1="66" y1="155" x2="194" y2="155" stroke="#b83a10" stroke-width=".8" opacity=".35"/>
+        <text id="a-sub" x="130" y="168" text-anchor="middle" font-family="'Noto Sans JP',sans-serif" font-size="10" fill="#7a6a52" letter-spacing="1">無添加チップス</text>
+      </svg>
+    </div>
+  </div>
+
+  <div class="pts">
+    <div class="slb">この案の特徴</div>
+    <div class="pi"><span class="arr">→</span>「陽わたり＝陽の光」をシンボルで直接表現。文字とビジュアルが同じ意味を語り、記憶に残りやすい</div>
+    <div class="pi"><span class="arr">→</span>りんごの形はゼロ。将来どの食材に展開してもロゴを変えなくていい</div>
+    <div class="pi"><span class="arr">→</span>「管理栄養士監修」を大きく・赤文字で入れることで、渡した瞬間から信頼が始まる</div>
+    <div class="pi"><span class="arr">→</span>中心シンボルだけ切り出してSNSアイコン・封緘シールに独立して使える</div>
+    <div class="pi"><span class="arr">→</span>白・黒・クリーム、どの背景でも見栄えが保たれる</div>
+    <div class="pi note"><span class="arr">※</span>名刺・パッケージ本採用の際は、Canvaで仕上げ版を別途制作する</div>
+  </div>
+
+  <div class="usg">
+    <div class="slb">使える場面</div>
+    <div class="ug">
+      <div class="uc"><span class="um">✅</span>名刺</div>
+      <div class="uc"><span class="um">✅</span>SNSアイコン</div>
+      <div class="uc"><span class="um">✅</span>パッケージ</div>
+      <div class="uc"><span class="um">✅</span>チラシ</div>
+      <div class="uc"><span class="um">✅</span>モノクロ印刷</div>
+      <div class="uc"><span class="um">✅</span>野菜展開後も</div>
+    </div>
+  </div>
+
+  <div class="mks">
+    <div class="slb">使用イメージ（← 横にスクロール）</div>
+    <div class="mks-sc">
+      <!-- 名刺 白 -->
+      <div class="mi">
+        <svg viewBox="0 0 160 91" width="160" height="91" xmlns="http://www.w3.org/2000/svg">
+          <rect width="160" height="91" rx="3" fill="#fdfaf4" stroke="#ddd0b8" stroke-width=".8"/>
+          <g transform="translate(22,45)">
+            <circle cx="0" cy="0" r="13" fill="#b83a10"/>
+            <line x1="0" y1="-15.5" x2="0" y2="-24" stroke="#b83a10" stroke-width="2.2" stroke-linecap="round" opacity=".9"/>
+            <line x1="15.5" y1="0" x2="24" y2="0" stroke="#b83a10" stroke-width="2.2" stroke-linecap="round" opacity=".9"/>
+            <line x1="-15.5" y1="0" x2="-24" y2="0" stroke="#b83a10" stroke-width="2.2" stroke-linecap="round" opacity=".9"/>
+            <line x1="10.9" y1="-10.9" x2="17" y2="-17" stroke="#b83a10" stroke-width="1.7" stroke-linecap="round" opacity=".68"/>
+            <line x1="-10.9" y1="-10.9" x2="-17" y2="-17" stroke="#b83a10" stroke-width="1.7" stroke-linecap="round" opacity=".68"/>
+            <ellipse cx="0" cy="-26.5" rx="2.2" ry="3.8" fill="#3a6040" opacity=".88"/>
+            <ellipse cx="26.5" cy="0" rx="3.8" ry="2.2" fill="#3a6040" opacity=".78"/>
+            <ellipse cx="-26.5" cy="0" rx="3.8" ry="2.2" fill="#3a6040" opacity=".78"/>
+          </g>
+          <line x1="51" y1="18" x2="51" y2="74" stroke="#ddd0b8" stroke-width=".7"/>
+          <text x="59" y="34" font-family="serif" font-size="12" font-weight="700" fill="#1c1408">陽わたり</text>
+          <text x="59" y="44" font-family="sans-serif" font-size="7" font-weight="700" fill="#b83a10">管理栄養士監修</text>
+          <line x1="59" y1="49" x2="152" y2="49" stroke="#ddd0b8" stroke-width=".5"/>
+          <text x="59" y="57" font-family="monospace" font-size="6.5" fill="#7a6a52">早川航陽</text>
+          <text x="59" y="65" font-family="monospace" font-size="6" fill="#7a6a52">090-9878-9140</text>
+          <text x="59" y="73" font-family="monospace" font-size="6" fill="#b83a10">@ky_cuisine</text>
+        </svg>
+        <div class="ml">名刺（白）</div>
+      </div>
+      <!-- 名刺 黒 -->
+      <div class="mi">
+        <svg viewBox="0 0 160 91" width="160" height="91" xmlns="http://www.w3.org/2000/svg">
+          <rect width="160" height="91" rx="3" fill="#1c1408"/>
+          <g transform="translate(22,45)">
+            <circle cx="0" cy="0" r="13" fill="#b83a10"/>
+            <line x1="0" y1="-15.5" x2="0" y2="-24" stroke="#b83a10" stroke-width="2.2" stroke-linecap="round" opacity=".88"/>
+            <line x1="15.5" y1="0" x2="24" y2="0" stroke="#b83a10" stroke-width="2.2" stroke-linecap="round" opacity=".88"/>
+            <line x1="-15.5" y1="0" x2="-24" y2="0" stroke="#b83a10" stroke-width="2.2" stroke-linecap="round" opacity=".88"/>
+            <line x1="10.9" y1="-10.9" x2="17" y2="-17" stroke="#b83a10" stroke-width="1.7" stroke-linecap="round" opacity=".65"/>
+            <line x1="-10.9" y1="-10.9" x2="-17" y2="-17" stroke="#b83a10" stroke-width="1.7" stroke-linecap="round" opacity=".65"/>
+            <ellipse cx="0" cy="-26.5" rx="2.2" ry="3.8" fill="#3a6040" opacity=".9"/>
+            <ellipse cx="26.5" cy="0" rx="3.8" ry="2.2" fill="#3a6040" opacity=".8"/>
+            <ellipse cx="-26.5" cy="0" rx="3.8" ry="2.2" fill="#3a6040" opacity=".8"/>
+          </g>
+          <line x1="51" y1="18" x2="51" y2="74" stroke="rgba(255,255,255,.1)" stroke-width=".7"/>
+          <text x="59" y="34" font-family="serif" font-size="12" font-weight="700" fill="#f5ead8">陽わたり</text>
+          <text x="59" y="44" font-family="sans-serif" font-size="7" font-weight="700" fill="#b83a10">管理栄養士監修</text>
+          <line x1="59" y1="49" x2="152" y2="49" stroke="rgba(255,255,255,.1)" stroke-width=".5"/>
+          <text x="59" y="57" font-family="monospace" font-size="6.5" fill="#9a8a72">早川航陽</text>
+          <text x="59" y="65" font-family="monospace" font-size="6" fill="#9a8a72">090-9878-9140</text>
+          <text x="59" y="73" font-family="monospace" font-size="6" fill="#b83a10">@ky_cuisine</text>
+        </svg>
+        <div class="ml">名刺（黒）</div>
+      </div>
+      <!-- SNSアイコン -->
+      <div class="mi">
+        <svg viewBox="0 0 80 80" width="80" height="80" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="40" cy="40" r="40" fill="#b83a10"/>
+          <g transform="translate(40,40)">
+            <circle cx="0" cy="0" r="14" fill="#fff" opacity=".18"/>
+            <line x1="0" y1="-17" x2="0" y2="-26" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".9"/>
+            <line x1="17" y1="0" x2="26" y2="0" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".9"/>
+            <line x1="-17" y1="0" x2="-26" y2="0" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".9"/>
+            <line x1="12" y1="-12" x2="18.4" y2="-18.4" stroke="#fff" stroke-width="2.2" stroke-linecap="round" opacity=".68"/>
+            <line x1="-12" y1="-12" x2="-18.4" y2="-18.4" stroke="#fff" stroke-width="2.2" stroke-linecap="round" opacity=".68"/>
+            <ellipse cx="0" cy="-28.5" rx="2.8" ry="4.8" fill="#fff" opacity=".88"/>
+            <ellipse cx="28.5" cy="0" rx="4.8" ry="2.8" fill="#fff" opacity=".78"/>
+            <ellipse cx="-28.5" cy="0" rx="4.8" ry="2.8" fill="#fff" opacity=".78"/>
+          </g>
+        </svg>
+        <div class="ml">SNSアイコン</div>
+      </div>
+      <!-- 封緘シール -->
+      <div class="mi">
+        <svg viewBox="0 0 80 80" width="80" height="80" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="40" cy="40" r="39" fill="#f5ead8" stroke="#ddd0b8" stroke-width=".8"/>
+          <circle cx="40" cy="40" r="34" fill="none" stroke="#b83a10" stroke-width=".8" opacity=".26"/>
+          <text x="40" y="13" text-anchor="middle" font-family="sans-serif" font-size="6.5" font-weight="700" fill="#3a6040" letter-spacing="1">管理栄養士監修</text>
+          <g transform="translate(40,42)">
+            <circle cx="0" cy="0" r="12" fill="#b83a10" opacity=".9"/>
+            <line x1="0" y1="-14.5" x2="0" y2="-22" stroke="#b83a10" stroke-width="2" stroke-linecap="round" opacity=".88"/>
+            <line x1="14.5" y1="0" x2="22" y2="0" stroke="#b83a10" stroke-width="2" stroke-linecap="round" opacity=".88"/>
+            <line x1="-14.5" y1="0" x2="-22" y2="0" stroke="#b83a10" stroke-width="2" stroke-linecap="round" opacity=".88"/>
+            <line x1="10.3" y1="-10.3" x2="15.6" y2="-15.6" stroke="#b83a10" stroke-width="1.6" stroke-linecap="round" opacity=".65"/>
+            <line x1="-10.3" y1="-10.3" x2="-15.6" y2="-15.6" stroke="#b83a10" stroke-width="1.6" stroke-linecap="round" opacity=".65"/>
+            <ellipse cx="0" cy="-24.5" rx="2.2" ry="3.8" fill="#3a6040" opacity=".88"/>
+            <ellipse cx="24.5" cy="0" rx="3.8" ry="2.2" fill="#3a6040" opacity=".78"/>
+            <ellipse cx="-24.5" cy="0" rx="3.8" ry="2.2" fill="#3a6040" opacity=".78"/>
+          </g>
+          <text x="40" y="71" text-anchor="middle" font-family="serif" font-size="9" font-weight="700" fill="#1c1408" letter-spacing="2">陽わたり</text>
+        </svg>
+        <div class="ml">封緘シール</div>
+      </div>
+      <!-- パッケージ -->
+      <div class="mi">
+        <svg viewBox="0 0 80 110" width="80" height="110" xmlns="http://www.w3.org/2000/svg">
+          <rect width="80" height="110" rx="3" fill="#f5ead8" stroke="#ddd0b8" stroke-width=".8"/>
+          <rect x="7" y="7" width="66" height="96" rx="2" fill="none" stroke="#b83a10" stroke-width=".5" opacity=".2"/>
+          <g transform="translate(40,40)">
+            <circle cx="0" cy="0" r="15" fill="#b83a10" opacity=".9"/>
+            <line x1="0" y1="-18" x2="0" y2="-28" stroke="#b83a10" stroke-width="2.5" stroke-linecap="round" opacity=".9"/>
+            <line x1="18" y1="0" x2="28" y2="0" stroke="#b83a10" stroke-width="2.5" stroke-linecap="round" opacity=".9"/>
+            <line x1="-18" y1="0" x2="-28" y2="0" stroke="#b83a10" stroke-width="2.5" stroke-linecap="round" opacity=".9"/>
+            <line x1="12.7" y1="-12.7" x2="19.8" y2="-19.8" stroke="#b83a10" stroke-width="1.8" stroke-linecap="round" opacity=".68"/>
+            <line x1="-12.7" y1="-12.7" x2="-19.8" y2="-19.8" stroke="#b83a10" stroke-width="1.8" stroke-linecap="round" opacity=".68"/>
+            <ellipse cx="0" cy="-31" rx="2.8" ry="4.8" fill="#3a6040" opacity=".88"/>
+            <ellipse cx="31" cy="0" rx="4.8" ry="2.8" fill="#3a6040" opacity=".78"/>
+            <ellipse cx="-31" cy="0" rx="4.8" ry="2.8" fill="#3a6040" opacity=".78"/>
+          </g>
+          <text x="40" y="76" text-anchor="middle" font-family="serif" font-size="11" font-weight="700" fill="#1c1408" letter-spacing="3">陽わたり</text>
+          <text x="40" y="87" text-anchor="middle" font-family="sans-serif" font-size="6.5" font-weight="700" fill="#b83a10" letter-spacing="1">管理栄養士監修</text>
+          <line x1="15" y1="92" x2="65" y2="92" stroke="#b83a10" stroke-width=".5" opacity=".3"/>
+          <text x="40" y="100" text-anchor="middle" font-family="sans-serif" font-size="6" fill="#7a6a52">無添加チップス</text>
+        </svg>
+        <div class="ml">パッケージ</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sel-wrap">
+    <button class="sel-btn" id="sel-A" onclick="choose('A')">この案を選ぶ</button>
+    <div class="sel-note">気になった案をタップして知らせてください</div>
+  </div>
+</div>
+
+<div class="gap"></div>
+
+<!-- ══════ PLAN B ══════ -->
+<div class="sec" id="pB">
+  <div class="ph phA">
+    <div class="ph-row">
+      <div class="ph-num">PLAN B</div>
+      <div class="ph-name">テキストファースト型</div>
+    </div>
+    <div class="ph-txt">「陽わたり」の文字を主役に。ブランド名の認知を最速で広げたいとき、名刺・チラシのヘッダーに最も馴染む横組みデザイン。</div>
+  </div>
+
+  <div class="lp">
+    <div class="bgrow">
+      <button class="bgb on" data-plan="B" data-col="#fdfaf4" onclick="setBg(this)"><span class="dot" style="background:#fdfaf4;"></span>白</button>
+      <button class="bgb" data-plan="B" data-col="#1c1408" onclick="setBg(this)"><span class="dot" style="background:#1c1408;"></span>黒</button>
+      <button class="bgb" data-plan="B" data-col="#f5ead8" onclick="setBg(this)"><span class="dot" style="background:#f5ead8;border-color:#c8b898;"></span>クリーム</button>
+    </div>
+    <div class="cvs" id="cB" style="background:#fdfaf4;">
+      <svg viewBox="0 0 280 118" xmlns="http://www.w3.org/2000/svg">
+        <g transform="translate(28,59)">
+          <circle cx="0" cy="0" r="17" fill="#b83a10"/>
+          <line x1="0" y1="-20" x2="0" y2="-31" stroke="#b83a10" stroke-width="2.8" stroke-linecap="round" opacity=".9"/>
+          <line x1="20" y1="0" x2="31" y2="0" stroke="#b83a10" stroke-width="2.8" stroke-linecap="round" opacity=".9"/>
+          <line x1="-20" y1="0" x2="-31" y2="0" stroke="#b83a10" stroke-width="2.8" stroke-linecap="round" opacity=".9"/>
+          <line x1="0" y1="20" x2="0" y2="28" stroke="#b83a10" stroke-width="2" stroke-linecap="round" opacity=".38"/>
+          <line x1="14.1" y1="-14.1" x2="21.9" y2="-21.9" stroke="#b83a10" stroke-width="2.1" stroke-linecap="round" opacity=".7"/>
+          <line x1="-14.1" y1="-14.1" x2="-21.9" y2="-21.9" stroke="#b83a10" stroke-width="2.1" stroke-linecap="round" opacity=".7"/>
+          <line x1="14.1" y1="14.1" x2="20" y2="20" stroke="#b83a10" stroke-width="1.7" stroke-linecap="round" opacity=".36"/>
+          <line x1="-14.1" y1="14.1" x2="-20" y2="20" stroke="#b83a10" stroke-width="1.7" stroke-linecap="round" opacity=".36"/>
+          <ellipse cx="0" cy="-34" rx="3" ry="5.2" fill="#3a6040" opacity=".88"/>
+          <ellipse cx="34" cy="0" rx="5.2" ry="3" fill="#3a6040" opacity=".78"/>
+          <ellipse cx="-34" cy="0" rx="5.2" ry="3" fill="#3a6040" opacity=".78"/>
+          <circle cx="-5" cy="-5" r="5.5" fill="#fff" opacity=".16"/>
+        </g>
+        <line id="b-div" x1="68" y1="21" x2="68" y2="97" stroke="#b83a10" stroke-width="1" opacity=".42"/>
+        <text id="b-brand" x="78" y="48" font-family="'Noto Serif JP',serif" font-size="29" font-weight="700" fill="#1c1408" letter-spacing="4">陽わたり</text>
+        <rect id="b-rect" x="78" y="55" width="192" height="14" rx="1" fill="#b83a10" opacity=".11"/>
+        <text id="b-dietitian" x="83" y="68" font-family="'Noto Sans JP',sans-serif" font-size="11" font-weight="700" fill="#b83a10" letter-spacing="2">管理栄養士監修</text>
+        <line id="b-line" x1="78" y1="79" x2="270" y2="79" stroke="#3a6040" stroke-width=".7" opacity=".38"/>
+        <text id="b-sub" x="78" y="93" font-family="'Noto Sans JP',sans-serif" font-size="10" fill="#7a6a52" letter-spacing="1">無添加チップス</text>
+      </svg>
+    </div>
+  </div>
+
+  <div class="pts">
+    <div class="slb">この案の特徴</div>
+    <div class="pi"><span class="arr">→</span>ブランド名「陽わたり」が最大化。知名度ゼロからのスタートに最も速効性がある</div>
+    <div class="pi"><span class="arr">→</span>「管理栄養士監修」を色帯でハイライト。視線が自然にそこへ集まる</div>
+    <div class="pi"><span class="arr">→</span>名刺・チラシのヘッダー横組みに最も自然に収まる</div>
+    <div class="pi"><span class="arr">→</span>Plan Aと同じシンボルを使うため、二つを組み合わせて使用できる</div>
+    <div class="pi note"><span class="arr">※</span>SNSプロフィールアイコン（丸形）には横長のため単独では使いにくい</div>
+  </div>
+
+  <div class="usg">
+    <div class="slb">使える場面</div>
+    <div class="ug">
+      <div class="uc"><span class="um">✅</span>名刺</div>
+      <div class="uc"><span class="um">△</span>SNSアイコン</div>
+      <div class="uc"><span class="um">✅</span>パッケージ</div>
+      <div class="uc"><span class="um">✅</span>チラシ</div>
+      <div class="uc"><span class="um">✅</span>モノクロ印刷</div>
+      <div class="uc"><span class="um">✅</span>野菜展開後も</div>
+    </div>
+  </div>
+
+  <div class="mks">
+    <div class="slb">使用イメージ（← 横にスクロール）</div>
+    <div class="mks-sc">
+      <!-- 名刺 白 -->
+      <div class="mi">
+        <svg viewBox="0 0 160 91" width="160" height="91" xmlns="http://www.w3.org/2000/svg">
+          <rect width="160" height="91" rx="3" fill="#fdfaf4" stroke="#ddd0b8" stroke-width=".8"/>
+          <g transform="translate(14,45)">
+            <circle cx="0" cy="0" r="10" fill="#b83a10"/>
+            <line x1="0" y1="-12" x2="0" y2="-18.5" stroke="#b83a10" stroke-width="1.8" stroke-linecap="round" opacity=".9"/>
+            <line x1="12" y1="0" x2="18.5" y2="0" stroke="#b83a10" stroke-width="1.8" stroke-linecap="round" opacity=".9"/>
+            <line x1="-12" y1="0" x2="-18.5" y2="0" stroke="#b83a10" stroke-width="1.8" stroke-linecap="round" opacity=".9"/>
+            <line x1="8.5" y1="-8.5" x2="13.1" y2="-13.1" stroke="#b83a10" stroke-width="1.4" stroke-linecap="round" opacity=".65"/>
+            <line x1="-8.5" y1="-8.5" x2="-13.1" y2="-13.1" stroke="#b83a10" stroke-width="1.4" stroke-linecap="round" opacity=".65"/>
+            <ellipse cx="0" cy="-20.5" rx="1.8" ry="3" fill="#3a6040" opacity=".88"/>
+            <ellipse cx="20.5" cy="0" rx="3" ry="1.8" fill="#3a6040" opacity=".78"/>
+            <ellipse cx="-20.5" cy="0" rx="3" ry="1.8" fill="#3a6040" opacity=".78"/>
+          </g>
+          <line x1="34" y1="21" x2="34" y2="70" stroke="#b83a10" stroke-width=".7" opacity=".36"/>
+          <text x="41" y="36" font-family="serif" font-size="11.5" font-weight="700" fill="#1c1408">陽わたり</text>
+          <rect x="41" y="40" width="113" height="8" rx=".5" fill="#b83a10" opacity=".1"/>
+          <text x="43" y="48" font-family="sans-serif" font-size="6.5" font-weight="700" fill="#b83a10">管理栄養士監修</text>
+          <line x1="41" y1="53" x2="153" y2="53" stroke="#ddd0b8" stroke-width=".5"/>
+          <text x="41" y="61" font-family="monospace" font-size="6" fill="#7a6a52">早川航陽</text>
+          <text x="41" y="69" font-family="monospace" font-size="5.5" fill="#7a6a52">090-9878-9140</text>
+          <text x="41" y="77" font-family="monospace" font-size="5.5" fill="#b83a10">@ky_cuisine</text>
+        </svg>
+        <div class="ml">名刺（白）</div>
+      </div>
+      <!-- 名刺 黒 -->
+      <div class="mi">
+        <svg viewBox="0 0 160 91" width="160" height="91" xmlns="http://www.w3.org/2000/svg">
+          <rect width="160" height="91" rx="3" fill="#1c1408"/>
+          <g transform="translate(14,45)">
+            <circle cx="0" cy="0" r="10" fill="#b83a10"/>
+            <line x1="0" y1="-12" x2="0" y2="-18.5" stroke="#b83a10" stroke-width="1.8" stroke-linecap="round" opacity=".88"/>
+            <line x1="12" y1="0" x2="18.5" y2="0" stroke="#b83a10" stroke-width="1.8" stroke-linecap="round" opacity=".88"/>
+            <line x1="-12" y1="0" x2="-18.5" y2="0" stroke="#b83a10" stroke-width="1.8" stroke-linecap="round" opacity=".88"/>
+            <line x1="8.5" y1="-8.5" x2="13.1" y2="-13.1" stroke="#b83a10" stroke-width="1.4" stroke-linecap="round" opacity=".62"/>
+            <line x1="-8.5" y1="-8.5" x2="-13.1" y2="-13.1" stroke="#b83a10" stroke-width="1.4" stroke-linecap="round" opacity=".62"/>
+            <ellipse cx="0" cy="-20.5" rx="1.8" ry="3" fill="#3a6040" opacity=".9"/>
+            <ellipse cx="20.5" cy="0" rx="3" ry="1.8" fill="#3a6040" opacity=".8"/>
+            <ellipse cx="-20.5" cy="0" rx="3" ry="1.8" fill="#3a6040" opacity=".8"/>
+          </g>
+          <line x1="34" y1="21" x2="34" y2="70" stroke="#b83a10" stroke-width=".7" opacity=".28"/>
+          <text x="41" y="36" font-family="serif" font-size="11.5" font-weight="700" fill="#f5ead8">陽わたり</text>
+          <rect x="41" y="40" width="113" height="8" rx=".5" fill="#b83a10" opacity=".18"/>
+          <text x="43" y="48" font-family="sans-serif" font-size="6.5" font-weight="700" fill="#b83a10">管理栄養士監修</text>
+          <line x1="41" y1="53" x2="153" y2="53" stroke="rgba(255,255,255,.1)" stroke-width=".5"/>
+          <text x="41" y="61" font-family="monospace" font-size="6" fill="#9a8a72">早川航陽</text>
+          <text x="41" y="69" font-family="monospace" font-size="5.5" fill="#9a8a72">090-9878-9140</text>
+          <text x="41" y="77" font-family="monospace" font-size="5.5" fill="#b83a10">@ky_cuisine</text>
+        </svg>
+        <div class="ml">名刺（黒）</div>
+      </div>
+      <!-- チラシ -->
+      <div class="mi">
+        <svg viewBox="0 0 148 56" width="148" height="56" xmlns="http://www.w3.org/2000/svg">
+          <rect width="148" height="56" rx="2" fill="#f5ead8" stroke="#ddd0b8" stroke-width=".7"/>
+          <g transform="translate(16,28)">
+            <circle cx="0" cy="0" r="9" fill="#b83a10"/>
+            <line x1="0" y1="-11" x2="0" y2="-17" stroke="#b83a10" stroke-width="1.5" stroke-linecap="round" opacity=".9"/>
+            <line x1="11" y1="0" x2="17" y2="0" stroke="#b83a10" stroke-width="1.5" stroke-linecap="round" opacity=".9"/>
+            <line x1="-11" y1="0" x2="-17" y2="0" stroke="#b83a10" stroke-width="1.5" stroke-linecap="round" opacity=".9"/>
+            <line x1="7.8" y1="-7.8" x2="12" y2="-12" stroke="#b83a10" stroke-width="1.2" stroke-linecap="round" opacity=".65"/>
+            <line x1="-7.8" y1="-7.8" x2="-12" y2="-12" stroke="#b83a10" stroke-width="1.2" stroke-linecap="round" opacity=".65"/>
+            <ellipse cx="0" cy="-19" rx="1.6" ry="2.8" fill="#3a6040" opacity=".88"/>
+            <ellipse cx="19" cy="0" rx="2.8" ry="1.6" fill="#3a6040" opacity=".78"/>
+            <ellipse cx="-19" cy="0" rx="2.8" ry="1.6" fill="#3a6040" opacity=".78"/>
+          </g>
+          <line x1="33" y1="12" x2="33" y2="44" stroke="#b83a10" stroke-width=".6" opacity=".36"/>
+          <text x="40" y="25" font-family="serif" font-size="12" font-weight="700" fill="#1c1408">陽わたり</text>
+          <rect x="40" y="29" width="100" height="7" rx=".5" fill="#b83a10" opacity=".1"/>
+          <text x="42" y="36" font-family="sans-serif" font-size="6" font-weight="700" fill="#b83a10">管理栄養士監修</text>
+          <line x1="40" y1="41" x2="142" y2="41" stroke="#3a6040" stroke-width=".4" opacity=".36"/>
+          <text x="40" y="49" font-family="sans-serif" font-size="5.5" fill="#7a6a52">無添加チップス</text>
+        </svg>
+        <div class="ml">チラシ ヘッダー</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sel-wrap">
+    <button class="sel-btn" id="sel-B" onclick="choose('B')">この案を選ぶ</button>
+    <div class="sel-note">気になった案をタップして知らせてください</div>
+  </div>
+</div>
+
+<div class="gap"></div>
+
+<!-- ══════ PLAN C ══════ -->
+<div class="sec" id="pC">
+  <div class="ph phG">
+    <div class="ph-row">
+      <div class="ph-num">PLAN C</div>
+      <div class="ph-name">植物エンブレム型</div>
+    </div>
+    <div class="ph-txt">植物の生命力を丸い枠に収めたエンブレム。パッケージのシール・封緘スタンプに最も映える。高級感とクラフト感を同時に出せるデザイン。</div>
+  </div>
+
+  <div class="lp">
+    <div class="bgrow">
+      <button class="bgb on" data-plan="C" data-col="#f5ead8" onclick="setBg(this)"><span class="dot" style="background:#f5ead8;border-color:#c8b898;"></span>クリーム</button>
+      <button class="bgb" data-plan="C" data-col="#fdfaf4" onclick="setBg(this)"><span class="dot" style="background:#fdfaf4;"></span>白</button>
+      <button class="bgb" data-plan="C" data-col="#1c1408" onclick="setBg(this)"><span class="dot" style="background:#1c1408;"></span>黒</button>
+    </div>
+    <div class="cvs" id="cC" style="background:#f5ead8;">
+      <svg viewBox="0 0 220 210" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="110" cy="98" r="84" fill="none" stroke="#3a6040" stroke-width="1.2" opacity=".24"/>
+        <circle cx="110" cy="98" r="74" fill="none" stroke="#3a6040" stroke-width=".5" opacity=".13"/>
+        <text id="c-dietitian" x="110" y="20" text-anchor="middle" font-family="'Noto Sans JP',sans-serif" font-size="13" font-weight="700" fill="#3a6040" letter-spacing="2">管理栄養士監修</text>
+        <g transform="translate(110,98)">
+          <circle cx="0" cy="0" r="18" fill="#b83a10" opacity=".9"/>
+          <circle cx="0" cy="0" r="9.5" fill="#c87000" opacity=".82"/>
+          <line x1="0" y1="-18" x2="0" y2="-38" stroke="#3a6040" stroke-width="2.2" stroke-linecap="round"/>
+          <line x1="0" y1="-28" x2="-14" y2="-36" stroke="#3a6040" stroke-width="1.7" stroke-linecap="round" opacity=".85"/>
+          <line x1="0" y1="-28" x2="14" y2="-36" stroke="#3a6040" stroke-width="1.7" stroke-linecap="round" opacity=".85"/>
+          <ellipse cx="0" cy="-43" rx="4.5" ry="8" fill="#3a6040" opacity=".88"/>
+          <ellipse cx="-17" cy="-40" rx="3.6" ry="6.5" fill="#3a6040" opacity=".73" transform="rotate(-24,-17,-40)"/>
+          <ellipse cx="17" cy="-40" rx="3.6" ry="6.5" fill="#3a6040" opacity=".73" transform="rotate(24,17,-40)"/>
+          <circle cx="-5.5" cy="-5.5" r="5.5" fill="#fff" opacity=".18"/>
+        </g>
+        <text id="c-brand" x="110" y="192" text-anchor="middle" font-family="'Noto Serif JP',serif" font-size="22" font-weight="700" fill="#1c1408" letter-spacing="6">陽わたり</text>
+        <line id="c-line" x1="42" y1="199" x2="178" y2="199" stroke="#b83a10" stroke-width=".9" opacity=".35"/>
+        <text id="c-sub" x="110" y="209" text-anchor="middle" font-family="'Noto Sans JP',sans-serif" font-size="10" fill="#7a6a52" letter-spacing="1">無添加チップス</text>
+      </svg>
+    </div>
+  </div>
+
+  <div class="pts">
+    <div class="slb">この案の特徴</div>
+    <div class="pi"><span class="arr">→</span>丸いエンブレムがパッケージシール・封緘スタンプに圧倒的に映える</div>
+    <div class="pi"><span class="arr">→</span>「管理栄養士監修」をシンボル上部に大きく。エンブレムを見た瞬間に目に入る</div>
+    <div class="pi"><span class="arr">→</span>植物の幹・枝・葉のみで構成。特定の食材を示さず将来の展開にも対応</div>
+    <div class="pi"><span class="arr">→</span>高級感とクラフト感の両立。エステ向けギフト・飲み屋での物販にも向く</div>
+    <div class="pi note"><span class="arr">※</span>縦長のためBASEヘッダー（横長）では小さめの表示になる</div>
+    <div class="pi note"><span class="arr">※</span>SNSアイコンへの単独使用はPlan Aが向いている</div>
+  </div>
+
+  <div class="usg">
+    <div class="slb">使える場面</div>
+    <div class="ug">
+      <div class="uc"><span class="um">△</span>名刺</div>
+      <div class="uc"><span class="um">△</span>SNSアイコン</div>
+      <div class="uc"><span class="um">✅</span>パッケージ</div>
+      <div class="uc"><span class="um">✅</span>チラシ</div>
+      <div class="uc"><span class="um">✅</span>モノクロ印刷</div>
+      <div class="uc"><span class="um">✅</span>野菜展開後も</div>
+    </div>
+  </div>
+
+  <div class="mks">
+    <div class="slb">使用イメージ（← 横にスクロール）</div>
+    <div class="mks-sc">
+      <!-- 封緘シール -->
+      <div class="mi">
+        <svg viewBox="0 0 100 100" width="100" height="100" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="50" cy="50" r="49" fill="#f5ead8" stroke="#ddd0b8" stroke-width=".8"/>
+          <circle cx="50" cy="50" r="43" fill="none" stroke="#b83a10" stroke-width=".8" opacity=".24"/>
+          <text x="50" y="14" text-anchor="middle" font-family="sans-serif" font-size="7.5" font-weight="700" fill="#3a6040" letter-spacing="1.5">管理栄養士監修</text>
+          <g transform="translate(50,52)">
+            <circle cx="0" cy="0" r="14" fill="#b83a10" opacity=".9"/>
+            <circle cx="0" cy="0" r="7.2" fill="#c87000" opacity=".82"/>
+            <line x1="0" y1="-14" x2="0" y2="-26" stroke="#3a6040" stroke-width="1.8" stroke-linecap="round"/>
+            <line x1="0" y1="-20" x2="-10" y2="-25" stroke="#3a6040" stroke-width="1.4" stroke-linecap="round" opacity=".85"/>
+            <line x1="0" y1="-20" x2="10" y2="-25" stroke="#3a6040" stroke-width="1.4" stroke-linecap="round" opacity=".85"/>
+            <ellipse cx="0" cy="-29" rx="3.2" ry="5.5" fill="#3a6040" opacity=".88"/>
+            <ellipse cx="-12" cy="-27" rx="2.6" ry="4.5" fill="#3a6040" opacity=".73" transform="rotate(-24,-12,-27)"/>
+            <ellipse cx="12" cy="-27" rx="2.6" ry="4.5" fill="#3a6040" opacity=".73" transform="rotate(24,12,-27)"/>
+          </g>
+          <text x="50" y="86" text-anchor="middle" font-family="serif" font-size="10.5" font-weight="700" fill="#1c1408" letter-spacing="3">陽わたり</text>
+          <line x1="18" y1="90" x2="82" y2="90" stroke="#b83a10" stroke-width=".6" opacity=".3"/>
+          <text x="50" y="98" text-anchor="middle" font-family="sans-serif" font-size="5.5" fill="#7a6a52">無添加チップス</text>
+        </svg>
+        <div class="ml">封緘シール</div>
+      </div>
+      <!-- パッケージ -->
+      <div class="mi">
+        <svg viewBox="0 0 90 120" width="90" height="120" xmlns="http://www.w3.org/2000/svg">
+          <rect width="90" height="120" rx="3" fill="#f5ead8" stroke="#ddd0b8" stroke-width=".8"/>
+          <rect x="7" y="7" width="76" height="106" rx="2" fill="none" stroke="#b83a10" stroke-width=".5" opacity=".18"/>
+          <text x="45" y="22" text-anchor="middle" font-family="sans-serif" font-size="6" font-weight="700" fill="#3a6040" letter-spacing="1">管理栄養士監修</text>
+          <circle cx="45" cy="58" r="30" fill="none" stroke="#3a6040" stroke-width=".7" opacity=".2"/>
+          <g transform="translate(45,58)">
+            <circle cx="0" cy="0" r="13" fill="#b83a10" opacity=".9"/>
+            <circle cx="0" cy="0" r="6.5" fill="#c87000" opacity=".82"/>
+            <line x1="0" y1="-13" x2="0" y2="-24" stroke="#3a6040" stroke-width="1.6" stroke-linecap="round"/>
+            <line x1="0" y1="-18.5" x2="-9" y2="-23" stroke="#3a6040" stroke-width="1.2" stroke-linecap="round" opacity=".85"/>
+            <line x1="0" y1="-18.5" x2="9" y2="-23" stroke="#3a6040" stroke-width="1.2" stroke-linecap="round" opacity=".85"/>
+            <ellipse cx="0" cy="-27" rx="2.8" ry="4.8" fill="#3a6040" opacity=".88"/>
+            <ellipse cx="-11" cy="-25" rx="2.2" ry="4" fill="#3a6040" opacity=".72" transform="rotate(-24,-11,-25)"/>
+            <ellipse cx="11" cy="-25" rx="2.2" ry="4" fill="#3a6040" opacity=".72" transform="rotate(24,11,-25)"/>
+          </g>
+          <text x="45" y="98" text-anchor="middle" font-family="serif" font-size="10" font-weight="700" fill="#1c1408" letter-spacing="3">陽わたり</text>
+          <line x1="16" y1="103" x2="74" y2="103" stroke="#b83a10" stroke-width=".5" opacity=".28"/>
+          <text x="45" y="112" text-anchor="middle" font-family="sans-serif" font-size="5.5" fill="#7a6a52">無添加チップス</text>
+        </svg>
+        <div class="ml">パッケージ</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sel-wrap">
+    <button class="sel-btn" id="sel-C" onclick="choose('C')">この案を選ぶ</button>
+    <div class="sel-note">気になった案をタップして知らせてください</div>
+  </div>
+</div>
+
+<div class="gap"></div>
+
+<!-- ══════ NEXT ══════ -->
+<div class="sec" id="next">
+  <div class="ph phN">
+    <div class="ph-row">
+      <div class="ph-name">ハルからの提案</div>
+    </div>
+    <div class="ph-txt">3案を比較したうえでの推奨案と、次に決めることをまとめました。</div>
+  </div>
+
+  <div style="padding:16px;border-bottom:1px solid var(--B);">
+    <div class="rec-banner">
+      <strong>推奨：Plan A をメインに、シールは Plan C を並行使用</strong>
+      両案はシンボルを共有しているため、ブランドの統一感が保たれる。Plan A は名刺・SNS・ECの全媒体に対応でき、Plan C の丸エンブレムをパッケージシールに使うことで高級感も出せる。
+    </div>
+  </div>
+
+  <div style="padding:16px 16px 8px;border-bottom:1px solid var(--B);">
+    <div class="slb">3案まとめ</div>
+    <div style="display:grid;grid-template-columns:auto 1fr;gap:0;border:1px solid var(--B);border-radius:3px;overflow:hidden;font-size:13px;">
+      <div style="padding:10px 14px;background:#fff8f0;border-bottom:1px solid var(--B);font-weight:700;color:var(--T);">A ★</div>
+      <div style="padding:10px 14px;border-bottom:1px solid var(--B);">SNS・名刺・パッケージ 全媒体に対応</div>
+      <div style="padding:10px 14px;background:#fffbf5;border-bottom:1px solid var(--B);font-weight:700;color:var(--A);">B</div>
+      <div style="padding:10px 14px;border-bottom:1px solid var(--B);">名刺・チラシ最強。認知を最速で広げる</div>
+      <div style="padding:10px 14px;background:#f3faf5;font-weight:700;color:var(--G);">C</div>
+      <div style="padding:10px 14px;">パッケージシール・スタンプに最も映える</div>
+    </div>
+  </div>
+
+  <div style="padding:16px;">
+    <div class="slb" style="margin-bottom:12px;">次に決めること</div>
+    <div class="ni"><div class="nn">01</div><div class="nt"><strong>どの案にするか選ぶ</strong>気になる案の「この案を選ぶ」ボタンを押すか、LINEで一言送ってください</div></div>
+    <div class="ni"><div class="nn">02</div><div class="nt"><strong>Canvaで仕上げ版を制作</strong>採用案をもとに名刺・チラシ・BASEで使える正式版を一緒に作る</div></div>
+    <div class="ni"><div class="nn">03</div><div class="nt"><strong>名刺・チラシを印刷発注</strong>デザイン完成後、ラクスルで発注。1,000円台から可能</div></div>
+    <div class="ni"><div class="nn">04</div><div class="nt"><strong>@ky_cuisine のアイコンを更新</strong>Instagram・Facebookのプロフィールに適用して発信を始める</div></div>
+    <div class="ni"><div class="nn">05</div><div class="nt"><strong>BASEショップのヘッダーに反映</strong>ショップ開設と同時にブランドの統一感を出す</div></div>
+  </div>
+</div>
+
+<div class="gap"></div>
+
+<!-- FOOTER -->
+<div class="ft">
+  <div class="ft-t">陽わたり｜ロゴ提案 v7</div>
+  <div class="ft-sub">早川さん、気になった案があれば<br>「A がいい」など一言LINEしてください</div>
+</div>
+
+<script>
+// ── 背景切替 ──
+function setBg(btn) {
+  const plan = btn.dataset.plan;
+  const col  = btn.dataset.col;
+  const dark = col === '#1c1408';
+  const tf   = dark ? '#f5ead8' : '#1c1408';
+  const sf   = dark ? '#c87000' : '#b83a10';
+  const dim  = dark ? '#9a8a72' : '#7a6a52';
+
+  document.getElementById('c'+plan).style.background = col;
+
+  if (plan === 'A') {
+    set('a-brand',     'fill', tf);
+    set('a-dietitian', 'fill', sf);
+    set('a-line',      'stroke', sf);
+    set('a-sub',       'fill', dim);
+  }
+  if (plan === 'B') {
+    set('b-brand',     'fill', tf);
+    set('b-sub',       'fill', dim);
+    set('b-div',       'stroke', dark ? 'rgba(255,255,255,0.2)' : '#b83a10');
+    set('b-dietitian', 'fill', sf);
+    set('b-rect',      'fill', sf, 'opacity', dark ? '.18' : '.11');
+    set('b-line',      'stroke', '#3a6040');
+  }
+  if (plan === 'C') {
+    set('c-brand',     'fill', tf);
+    set('c-sub',       'fill', dim);
+    set('c-line',      'stroke', sf);
+    set('c-dietitian', 'fill', '#3a6040');
+  }
+
+  // ボタン状態更新
+  document.querySelectorAll(`.bgb[data-plan="${plan}"]`).forEach(b => b.classList.remove('on'));
+  btn.classList.add('on');
+}
+
+function set(id, attr, val, attr2, val2) {
+  const el = document.getElementById(id);
+  if (!el) return;
+  el.setAttribute(attr, val);
+  if (attr2) el.setAttribute(attr2, val2);
+}
+
+// ── 案を選ぶ ──
+function choose(plan) {
+  ['A','B','C'].forEach(p => {
+    const btn = document.getElementById('sel-'+p);
+    if (!btn) return;
+    if (p === plan) {
+      btn.classList.add('chosen');
+      btn.textContent = '✓ この案を選びました';
+    } else {
+      btn.classList.remove('chosen');
+      btn.textContent = 'この案を選ぶ';
+    }
+  });
+}
+
+// ── ナビ ──
+const navIds = ['pA','pB','pC','next'];
+
+function go(id, idx) {
+  document.getElementById(id).scrollIntoView({behavior:'smooth', block:'start'});
+  updateNav(idx);
+}
+
+function updateNav(idx) {
+  document.querySelectorAll('.nb').forEach((b, i) => b.classList.toggle('on', i === idx));
+}
+
+window.addEventListener('scroll', () => {
+  let cur = 0;
+  navIds.forEach((id, i) => {
+    const el = document.getElementById(id);
+    if (el && el.getBoundingClientRect().top <= 60) cur = i;
+  });
+  updateNav(cur);
+}, { passive: true });
+</script>
+</body>
+</html>
